@@ -1,1 +1,1 @@
-Welcome to the nexserver wiki!
+# 欢迎来到Nex的官方Wiki
